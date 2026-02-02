@@ -1,0 +1,2 @@
+# odoo-HR
+odoo
